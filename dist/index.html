@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SIFIRA VUR</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="/assets/index-DLFaTfsx.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-BfQZWgFK.css">
+</head>
+<body>
+<div id="camslot"><span>KAMERA ALANI</span></div>
+<div id="stage">
+  <canvas id="view"></canvas>
+  <div id="hud" hidden>
+    <div id="plate">
+      <div id="rage" title="Sinir"><span id="mood">😌</span><div id="rageb"></div></div>
+      <div class="main">
+        <div class="cap">KALAN SAÇ</div>
+        <div id="count">1.000.000</div>
+        <div class="bar"><i id="bar"></i></div>
+      </div>
+      <div class="win"><span>WIN</span><b id="wins">0</b><em id="goal">/50</em></div>
+    </div>
+    <div id="ring" hidden>
+      <svg viewBox="0 0 120 120"><defs><pattern id="stripes" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="20" height="20" fill="#f6efe0"/><rect width="6.6" height="20" fill="#c2321f"/><rect x="10" width="6.6" height="20" fill="#175a8f"/></pattern></defs>
+        <circle cx="60" cy="60" r="50" fill="rgba(8,24,28,.78)" stroke="rgba(246,239,224,.22)" stroke-width="9"/><circle id="arc" cx="60" cy="60" r="50" fill="none" stroke="url(#stripes)" stroke-width="9" pathLength="1" stroke-dasharray="1" transform="rotate(-90 60 60)"/></svg>
+      <b id="secs">20</b>
+    </div>
+    <div id="shield" hidden><span>WIN KORUMASI</span><b id="shieldN">0</b></div>
+    <div id="machine"><span id="mname">MAKİNE</span><div id="mlv"></div></div>
+    <ol id="legend"></ol>
+    <div id="fans"><h3>EN ÇOK BEĞENENLER</h3><ol id="top"></ol><div class="like"><i id="likebar"></i><span id="liketxt"></span></div></div>
+    <div id="floats"></div>
+    <div id="say" hidden><span></span></div>
+    <div id="zzz" hidden><i>Z</i><i>z</i><i>z</i></div>
+    <div id="tip" hidden><i id="tipb"></i><kbd id="tipk"></kbd><b id="tipt"></b></div>
+    <div id="arrow" hidden><svg viewBox="0 0 40 40"><path d="M6 20h20M18 9l12 11-12 11" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>kalan teller</span></div>
+    <div id="banner" hidden><b></b><span></span></div>
+    <div id="live" class="off"></div>
+  </div>
+  <div id="break" hidden><div><b>KISA ARA</b><span>Birazdan dönüyoruz ✂</span></div><small>Esc: devam · S: ayarlar</small></div>
+  <div id="wipe"><div><b>SIRADAKİ MÜŞTERİ</b><span id="wipeN"></span></div></div>
+  <div id="menu">
+    <div class="card">
+      <h1><span>SIFIRA</span><span>VUR</span></h1>
+      <p id="lead">Müşteriyi sıfıra vur. İzleyiciler hediyeyle saç ekler, keser, tokat atar.</p>
+      <div id="load"><i></i></div>
+      <form id="setup" hidden autocomplete="off">
+        <fieldset><legend>TikTok bağlantısı</legend>
+          <div class="row"><input id="s-user" placeholder="@kullaniciadi" spellcheck="false" maxlength="40"><button type="button" id="s-connect" class="small">Bağlan</button></div>
+          <p id="s-status" class="st off">Köprü kapalı</p>
+          <label class="chk"><input type="checkbox" id="s-demo"> Demo izleyiciler (sahte hediye ve beğeni, deneme için)</label>
+        </fieldset>
+        <fieldset><legend>Müzik (YouTube)</legend>
+          <div class="row"><input id="s-yt" placeholder="YouTube video ya da çalma listesi linki" spellcheck="false"><button type="button" id="s-ytplay" class="small">Dinle</button></div>
+          <p id="s-ytst" class="st"></p>
+          <label class="rng"><span>Müzik sesi</span><input type="range" id="s-musicVol" min="0" max="100"><output></output></label>
+          <label class="rng"><span>Oyun sesi</span><input type="range" id="s-gameVol" min="0" max="100"><output></output></label>
+          <p class="note">Telifli şarkılar TikTok yayınında sesin kısılmasına yol açabilir; telifsiz ya da izinli müzik seç.</p>
+        </fieldset>
+        <fieldset><legend>Ekran</legend>
+          <label class="chk"><input type="checkbox" id="s-cam"> Üstte kamera alanı bırak</label>
+          <label class="chk"><input type="checkbox" id="s-legend"> Hediye listesi</label>
+          <label class="chk"><input type="checkbox" id="s-fans"> En çok beğenenler</label>
+          <button type="button" id="s-popup" class="ghost small">Dikey yayın penceresi aç (9:16)</button>
+        </fieldset>
+        <fieldset><legend>Oyun</legend>
+          <label class="num"><span>Hedef WIN</span><input type="number" id="s-winTarget" min="5" max="200"></label>
+          <label class="num"><span>Sıfırda dayanma (sn)</span><input type="number" id="s-countdown" min="5" max="60"></label>
+          <label class="num"><span>Kaç sinirde kalkıp gider</span><input type="number" id="s-maxAnger" min="3" max="30"></label>
+          <label class="num"><span>Kaç beğenide 10.000 saç</span><input type="number" id="s-likeStep" min="100" max="10000" step="100"></label>
+          <label class="chk"><input type="checkbox" id="s-testKeys"> Test tuşları (1–9 hediye gönderir)</label>
+          <button type="button" id="s-defaults" class="ghost small">Önerilen ayarlara dön</button>
+        </fieldset>
+      </form>
+      <button id="go" hidden>Yayına geç</button>
+      <button id="offair" class="ghost" hidden>Yayından çık</button>
+      <button id="reset" class="ghost" hidden>Baştan başla (WIN 0)</button>
+      <details id="help" hidden><summary>Tuşlar ve TikTok LIVE Studio</summary>
+        <ol class="howto">
+          <li>Bu klasördeki <b>YAYIN-BASLAT</b> dosyasına çift tıkla: oyun ve TikTok köprüsü birlikte açılır.</li>
+          <li>Yukarıya TikTok kullanıcı adını yaz, <b>Bağlan</b>. Yayın açık değilse köprü bekler, yayın başlayınca kendisi bağlanır.</li>
+          <li><b>Dikey yayın penceresi aç</b> ile adres çubuğu olmayan 9:16 pencereyi aç.</li>
+          <li>LIVE Studio'da dikey düzen seç → Kaynak ekle → <b>Pencere yakalama</b> → bu pencere. Sesi de yakalaması için LIVE Studio'da masaüstü/uygulama sesini aç.</li>
+          <li>Yayını başlat, sonra burada <b>Yayına geç</b>. Esc kısa ara perdesini açar, izleyici ayarları görmez.</li>
+        </ol>
+<dl id="keys">
+        <dt>Sol tık (basılı)</dt><dd>İmlecin olduğu yeri kes, köpüğü sil</dd><dt>Sağ tık sürükle</dt><dd>Müşterinin etrafında dön</dd><dt>V</dt><dd>Berber gözü / dışarıdan bakış</dd><dt>Tekerlek</dt><dd>İmlecin olduğu yere yakınlaş / uzaklaş</dd><dt>R</dt><dd>Okkalı tokat (uyuyanı uyandırır)</dd><dt>Q</dt><dd>Yüze köpüklü çift tokat, sonra havluyla sil</dd><dt>E</dt><dd>Göbek değdir (her tokat ve değdirme +1 sinir; 10 olursa müşteri kalkar, WIN −1)</dd><dt>Boşluk</dt><dd>Sürekli kesme aç / kapa</dd>
+        <dt>C</dt><dd>Üstte kamera alanı bırak</dd><dt>G</dt><dd>Hediye listesini göster / gizle</dd><dt>M · F</dt><dd>Ses · Tam ekran</dd><dt>Esc</dt><dd>Kısa ara perdesi (yayında) · tekrar Esc devam</dd><dt>S</dt><dd>Arada ayarları aç</dd><dt>H</dt><dd>Test tuşları aç / kapa</dd>
+      </dl>
+      </details>
+    </div>
+  </div>
+</div>
+</body>
+</html>

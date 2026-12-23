@@ -1,0 +1,21 @@
+{
+  "name": "sifira-vur-live",
+  "private": true,
+  "license": "MIT",
+  "version": "1.0.0",
+  "description": "SIFIRA VUR - TikTok LIVE interactive barber game (ready-to-run streamer package)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/serve.js --ask",
+    "live": "node server/serve.js",
+    "demo": "node server/serve.js --demo",
+    "test": "node --test tests/normalize.test.js"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "2.6.0",
+    "ws": "^8.23.4"
+  }
+}

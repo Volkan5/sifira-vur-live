@@ -1,0 +1,24 @@
+{
+  "username": "",
+  "port": 8788,
+  "gifts": [
+    { "name": "Rose",         "icon": "🌹", "diamonds": 1,    "action": "add",     "amount": 5000,   "label": "+5 bin saç" },
+    { "name": "TikTok",       "icon": "🎵", "diamonds": 1,    "action": "cut",     "amount": 5000,   "label": "−5 bin saç" },
+    { "name": "Finger Heart", "icon": "👋", "diamonds": 5,    "action": "slap",                       "label": "Tokat" },
+    { "name": "Perfume",      "icon": "🐻", "diamonds": 20,   "action": "belly",                      "label": "Göbek değdir" },
+    { "name": "Doughnut",     "icon": "🍩", "diamonds": 30,   "action": "upgrade",                    "label": "Makine güçlenir" },
+    { "name": "Hand Hearts",  "icon": "💞", "diamonds": 100,  "action": "add",     "amount": 100000, "label": "+100 bin" },
+    { "name": "Confetti",     "icon": "🎊", "diamonds": 100,  "action": "cut",     "amount": 100000, "label": "−100 bin" },
+    { "name": "Money Gun",    "icon": "💸", "diamonds": 500,  "action": "cut",     "amount": 500000, "label": "−500 bin" },
+    { "name": "Galaxy",       "icon": "🌌", "diamonds": 1000, "action": "add",     "amount": 500000, "label": "+500 bin" }
+  ],
+  "diamondTiers": [
+    { "min": 1,    "max": 4,       "action": "add",     "amount": 5000 },
+    { "min": 5,    "max": 19,      "action": "slap" },
+    { "min": 20,   "max": 29,      "action": "belly" },
+    { "min": 30,   "max": 98,      "action": "upgrade" },
+    { "min": 99,   "max": 498,     "action": "cut",     "amount": 100000 },
+    { "min": 499,  "max": 998,     "action": "cut",     "amount": 500000 },
+    { "min": 999,  "max": 9999999, "action": "add",     "amount": 500000 }
+  ]
+}
